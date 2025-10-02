@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "498490095510",
+    "project_id": "vayntra-f7c82",
+    "storage_bucket": "vayntra-f7c82.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498490095510:android:ea10aebe1c67fd2f950fb7",
+        "android_client_info": {
+          "package_name": "com.example.vayntra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmmnNvAF_W8P_xt2mnOC0fUUfmBinMhlw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
