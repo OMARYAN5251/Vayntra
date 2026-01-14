@@ -8,9 +8,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/white"
-    tools:context=".ProfileActivity">
-
-    <!-- Profile Header Background -->
+    tools:context=".common.ProfileActivity">
     <View
         android:id="@+id/headerBackground"
         android:layout_width="0dp"
@@ -19,8 +17,6 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
-
-    <!-- Back Button -->
     <ImageView
         android:id="@+id/backButton"
         android:layout_width="48dp"
@@ -33,7 +29,6 @@
         android:layout_marginStart="16dp"
         android:layout_marginTop="16dp"/>
 
-    <!-- User Avatar -->
     <ImageView
         android:id="@+id/avatarImage"
         android:layout_width="120dp"
@@ -46,7 +41,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
 
-    <!-- User Name -->
     <TextView
         android:id="@+id/userName"
         android:layout_width="wrap_content"
@@ -60,7 +54,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
 
-    <!-- User Email -->
     <TextView
         android:id="@+id/userEmail"
         android:layout_width="wrap_content"
@@ -72,7 +65,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
 
-    <!-- Scrollable Profile Form -->
     <ScrollView
         android:id="@+id/profileFormScrollView"
         android:layout_width="0dp"
@@ -90,7 +82,6 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- Phone Number -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/phoneLayout"
                 style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -108,7 +99,6 @@
                     android:paddingStart="40dp"/>
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Address -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/addressLayout"
                 style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -126,7 +116,6 @@
                     android:paddingStart="40dp"/>
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Save Changes Button -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/saveButton"
                 android:layout_width="match_parent"
@@ -137,7 +126,6 @@
                 app:backgroundTint="@color/blue"
                 app:cornerRadius="16dp"/>
 
-            <!-- Logout Button -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/logoutButton"
                 android:layout_width="match_parent"

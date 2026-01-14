@@ -1,4 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <!-- App -->
     <string name="app_name">Vayntra</string>
-    <string name="featured_pgs_rooms"><![CDATA[Featured PGs & Rooms]]></string>
+
+    <!-- Dashboard -->
+    <string name="featured_pgs_rooms">Featured PGs &amp; Rooms</string>
+    <string name="featured_pgs_room">Featured PGs &amp; Rooms</string>
+    <string name="pg_image">PG Image</string>
+    <string name="favorite">Favorite</string>
+    <string name="rating">Rating</string>
+    <string name="announcements_alerts">Announcements &amp; Alerts</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="reset_password">Reset Your Password</string>
+
+    <string name="forgot_info">
+        Enter your account email or mobile number. We will send a secure link or OTP to reset your password.
+    </string>
+
+    <string name="hint_email_mobile">Email or mobile</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="need_help">Need help? Contact support</string>
+
+    <!-- Success messages -->
+    <string name="success_sent">Success — Link sent!</string>
+
+    <string name="success_sub">
+        Check your inbox or SMS. Link / OTP expires in 15 minutes.
+    </string>
+
+    <!-- Errors -->
+    <string name="error_empty">Please enter email or mobile</string>
+
+    <!-- Toast messages -->
+    <string name="toast_link_sent">Reset link sent successfully</string>
+    <string name="toast_otp_sent">OTP sent successfully</string>
+
+    <!-- Back button -->
+    <string name="back">Back</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="find_pgs_rooms_that_match_your_budget_and_lifestyle"><![CDATA[Find PGs & rooms that match your budget and lifestyle]]></string>
+    <string name="review_confirm"><![CDATA[Review & confirm ✅]]></string>
+    <string name="todo">TODO</string>
+    <string name="enable_alerts">Enable Alerts</string>
+    <string name="find_your_vibe">Find your Vibe,</string>
+
+
 </resources>

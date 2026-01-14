@@ -1,42 +1,132 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.cardview.widget.CardView
+<com.google.android.material.card.MaterialCardView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardRoot"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_margin="8dp"
-    app:cardCornerRadius="12dp"
-    app:cardElevation="4dp">
+    android:layout_marginStart="12dp"
+    android:layout_marginEnd="12dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="6dp"
+    app:strokeWidth="0dp"
+    android:foreground="?android:attr/selectableItemBackground"
+    app:cardUseCompatPadding="true">
 
-    <LinearLayout
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
         android:padding="12dp">
 
+        <!-- Thumbnail -->
+        <ImageView
+            android:id="@+id/ivThumb"
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/pg_image"
+            android:src="@drawable/ic_user_24"
+            android:background="@drawable/rounded_rect_light"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <!-- Favorite / heart button (overlay) -->
+        <ImageView
+            android:id="@+id/ivFavorite"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:padding="6dp"
+            android:src="@drawable/ic_favorite_outline"
+            android:contentDescription="@string/favorite"
+            android:background="@drawable/circle_white_shadow"
+            app:layout_constraintTop_toTopOf="@id/ivThumb"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBaseline_toBaselineOf="@id/ivThumb"
+            android:layout_marginEnd="8dp"
+            app:tint="@color/rose_600" />
+
+        <!-- Title -->
         <TextView
             android:id="@+id/pgName"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="PG Name"
-            android:textSize="18sp"
-            android:textStyle="bold"/>
+            android:text="Sunny Lodge"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#111111"
+            app:layout_constraintStart_toEndOf="@id/ivThumb"
+            app:layout_constraintTop_toTopOf="@id/ivThumb"
+            app:layout_constraintEnd_toStartOf="@id/ivFavorite"
+            android:ellipsize="end"
+            android:maxLines="1"/>
 
+        <!-- Subtitle / address -->
         <TextView
             android:id="@+id/pgAddress"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="PG Address"
-            android:textSize="14sp"
-            android:layout_marginTop="4dp"/>
+            android:text="Near University • Sector 3"
+            android:textSize="13sp"
+            android:textColor="#6B7280"
+            app:layout_constraintStart_toStartOf="@id/pgName"
+            app:layout_constraintTop_toBottomOf="@id/pgName"
+            app:layout_constraintEnd_toEndOf="@id/pgName"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:layout_marginTop="6dp"/>
 
-        <TextView
-            android:id="@+id/pgRent"
-            android:layout_width="wrap_content"
+        <!-- Row: Price chip + rating -->
+        <LinearLayout
+            android:id="@+id/rowBottom"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="₹5000/month"
-            android:textSize="14sp"
-            android:layout_marginTop="4dp"/>
-    </LinearLayout>
+            android:orientation="horizontal"
+            app:layout_constraintStart_toStartOf="@id/pgName"
+            app:layout_constraintTop_toBottomOf="@id/pgAddress"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical">
 
-</androidx.cardview.widget.CardView>
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipPrice"
+                style="@style/Widget.MaterialComponents.Chip.Entry"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="₹6,000 / mo"
+                android:textSize="13sp"
+                app:chipCornerRadius="8dp"
+                app:chipBackgroundColor="@color/teal_50"
+                app:chipStrokeWidth="0dp"
+                android:textColor="#056162" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginStart="12dp"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/ivStar"
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:src="@drawable/ic_star_filled"
+                    android:contentDescription="@string/rating"
+                    app:tint="#F59E0B" />
+
+                <TextView
+                    android:id="@+id/tvRating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="4.6"
+                    android:textSize="13sp"
+                    android:textColor="#374151"
+                    android:layout_marginStart="6dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

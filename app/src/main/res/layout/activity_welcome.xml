@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/background"
-    tools:context=".WelcomeActivity">
+    tools:context=".core.auth.WelcomeActivity">
 
     <!-- Top Half Container -->
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -21,10 +21,10 @@
         <!-- Logo -->
         <ImageView
             android:id="@+id/welcomeLogo"
-            android:layout_width="413dp"
-            android:layout_height="369dp"
+            android:layout_width="322dp"
+            android:layout_height="244dp"
             android:contentDescription="App Logo"
-            android:src="@drawable/vylogo"
+            android:src="@drawable/logo"
             app:layout_constraintBottom_toTopOf="@id/welcomeTitle"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
