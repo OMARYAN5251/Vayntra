@@ -1,4 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
 
     <application
         android:allowBackup="true"
@@ -9,29 +15,102 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Vayntra">
-
         <activity
-            android:name=".WelcomeActivity"
+            android:name=".dashboard.owner.inventory.AddPgActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.owner.inventory.FacilitiesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.owner.inventory.AddRoomsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".public_ui.landing.explore.BookingSuccessActivity"
+            android:exported="false" />
+        <activity
+            android:name=".public_ui.landing.explore.RoomDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".public_ui.landing.explore.ExploreActivity"
+            android:exported="true" />
+        <activity
+            android:name=".public_ui.landing.HomePublicActivity"
+            android:exported="true" />
+        <activity
+            android:name=".dashboard.tenant.payments.RentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.tenant.payments.RentPaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.tenant.complaints.RaiseComplaintActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.tenant.notices.NoticeHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.tenant.complaints.ComplaintHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.tenant.proof.ProofVaultHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.tenant.payments.RentReceiptActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.owner.pg.PgDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.tenant.requests.TenantRequestsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".core.auth.ForgotPasswordActivity"
+            android:exported="true" />
+        <activity
+            android:name=".common.ItemCategory"
+            android:exported="false" />
+        <activity
+            android:name=".core.auth.WelcomeActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
+
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
-        <activity android:name=".AnalyticsActivity" android:exported="false" />
-        <activity android:name=".StaffActivity" android:exported="false" />
-        <activity android:name=".NoticesActivity" android:exported="false" />
-        <activity android:name=".ComplaintsActivity" android:exported="false" />
-        <activity android:name=".RentActivity" android:exported="false" />
-        <activity android:name=".RoomDetailsActivity" android:exported="false" />
-        <activity android:name=".ProfileActivity" android:exported="false" />
-        <activity android:name=".OwnerDashboardActivity" android:exported="false" />
-        <activity android:name=".StudentDashboardActivity" android:exported="false" />
-        <activity android:name=".SignupActivity" android:exported="false" />
-        <activity android:name=".LoginActivity" android:exported="false" />
-        <activity android:name=".MainActivity" android:exported="false" />
-
+        <activity
+            android:name=".common.AnalyticsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".common.StaffActivity"
+            android:exported="false" />
+        <activity
+            android:name=".common.NoticesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".common.ComplaintsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".common.RoomDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".common.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard.tenant.dashboard.TenantDashboardActivity"
+            android:exported="true" />
+        <activity
+            android:name=".dashboard.owner.OwnerDashboardActivity"
+            android:exported="true" />
+        <activity
+            android:name=".signup.SignupActivity"
+            android:exported="true" />
+        <activity
+            android:name=".core.auth.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".common.MainActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
